@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Premium luxury chauffeur service. Airport transfers, corporate travel, weddings & events. Professional drivers, immaculate fleet. Book online instantly." />
+  <meta name="keywords" content="luxury chauffeur, airport transfer, executive car service, private driver, wedding car hire" />
+  <meta property="og:title" content="EliteDrive | Luxury Chauffeur Service" />
+  <meta property="og:description" content="Premium chauffeur service for airport transfers, corporate travel and special events." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <title>EliteDrive | Luxury Chauffeur & Executive Car Service</title>
+
+  <!-- Preload critical font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "EliteDrive Chauffeur Service",
+    "image": "https://yourdomain.com/images/logo.png",
+    "description": "Premium luxury chauffeur service specializing in airport transfers, corporate travel, and special events.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Luxury Lane",
+      "addressLocality": "London",
+      "postalCode": "SW1A 1AA",
+      "addressCountry": "GB"
+    },
+    "telephone": "+44-20-1234-5678",
+    "openingHours": "Mo-Su 00:00-23:59",
+    "priceRange": "£££",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "247"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- ========== ANNOUNCEMENT BAR ========== -->
+  <div class="announcement-bar">
+    <p>✨ Early booking discount: <strong>15% OFF</strong> all airport transfers this month — 
+      <a href="#booking">Book Now</a>
+    </p>
+    <button class="ann-close" aria-label="Close announcement">&times;</button>
+  </div>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+
+      <!-- Logo -->
+      <a href="#" class="logo" aria-label="EliteDrive Home">
+        <span class="logo-icon">◆</span>
+        <span class="logo-text">Elite<span class="gold">Drive</span></span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#fleet">Fleet</a></li>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle">Locations <i class="fa fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="#">London Heathrow</a></li>
+            <li><a href="#">Gatwick Airport</a></li>
+            <li><a href="#">London City</a></li>
+            <li><a href="#">Stansted Airport</a></li>
+            <li><a href="#">Central London</a></li>
+          </ul>
+        </li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <a href="tel:+442012345678" class="phone-btn">
+          <i class="fa fa-phone"></i>
+          <span>+44 20 1234 5678</span>
+        </a>
+        <a href="#booking" class="btn btn-gold">Book Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu-close" id="mobileClose">&times;</button>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#fleet">Fleet</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="mobile-menu-bottom">
+      <a href="tel:+442012345678" class="btn btn-outline-gold">
+        <i class="fa fa-phone"></i> Call Us
+      </a>
+      <a href="#booking" class="btn btn-gold">Book Now</a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="hero-overlay"></div>
+        <!-- Replace src with your actual hero image -->
+        <img 
+          src="https://images.unsplash.com/photo-1563720223185-11003d516935?w=1600&q=80" 
+          alt="Luxury black chauffeur car" 
+          class="hero-img"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-badge">
+          <span>⭐ 4.9/5 — Over 2,400 satisfied clients</span>
+        </div>
+        <h1 class="hero-title">
+          Your Journey,<br />
+          <span class="gold">Perfected.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Premium chauffeur service for airport transfers, corporate travel, 
+          weddings and special events. Available 24/7.
+        </p>
+
+        <!-- TRUST BADGES -->
+        <div class="hero-trust">
+          <div class="trust-item">
+            <i class="fa fa-shield-halved"></i>
+            <span>Fully Insured</span>
+          </div>
+          <div class="trust-item">
+            <i class="fa fa-clock"></i>
+            <span>24/7 Available</span>
+          </div>
+          <div class="trust-item">
+            <i class="fa fa-star"></i>
+            <span>4.9 Google Rating</span>
+          </div>
+          <div class="trust-item">
+            <i class="fa fa-plane"></i>
+            <span>Flight Tracking</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BOOKING FORM ========== -->
+    <section class="booking-section" id="booking">
+      <div class="container">
+        <div class="booking-card">
+          <div class="booking-header">
+            <h2>Get an Instant Quote</h2>
+            <p>Fill in your details — we'll confirm within minutes</p>
+          </div>
+
+          <!-- Booking Tabs -->
+          <div class="booking-tabs">
+            <button class="tab-btn active" data-tab="transfer">
+              <i class="fa fa-route"></i> Transfer
+            </button>
+            <button class="tab-btn" data-tab="hourly">
+              <i class="fa fa-clock"></i> Hourly
+            </button>
+            <button class="tab-btn" data-tab="quote">
+              <i class="fa fa-file-invoice"></i> Get Quote
+            </button>
+          </div>
+
+          <!-- Tab: Transfer -->
+          <form class="booking-form tab-content active" id="tab-transfer" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="pickup">
+                  <i class="fa fa-location-dot"></i> Pickup Location *
+                </label>
+                <input 
+                  type="text" 
+                  id="pickup" 
+                  name="pickup" 
+                  placeholder="Airport, hotel or address..."
+                  required 
+                  autocomplete="off"
+                />
+              </div>
+              <div class="form-group">
+                <label for="destination">
+                  <i class="fa fa-flag-checkered"></i> Destination *
+                </label>
+                <input 
+                  type="text" 
+                  id="destination" 
+                  name="destination" 
+                  placeholder="Drop-off location..."
+                  required 
+                  autocomplete="off"
+                />
+              </div>
+            </div>
+
+            <div class="form-row form-row-3">
+              <div class="form-group">
+                <label for="date">
+                  <i class="fa fa-calendar"></i> Date *
+                </label>
+                <input type="date" id="date" name="date" required />
+              </div>
+              <div class="form-group">
+                <label for="time">
+                  <i class="fa fa-clock"></i> Time *
+                </label>
+                <input type="time" id="time" name="time" required />
+              </div>
+              <div class="form-group">
+                <label for="passengers">
+                  <i class="fa fa-users"></i> Passengers *
+                </label>
+                <select id="passengers" name="passengers" required>
+                  <option value="">Select...</option>
+                  <option value="1">1 Passenger</option>
+                  <option value="2">2 Passengers</option>
+                  <option value="3">3 Passengers</option>
+                  <option value="4">4 Passengers</option>
+                  <option value="5-6">5-6 Passengers</option>
+                  <option value="7+">7+ Passengers</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row form-row-3">
+              <div class="form-group">
+                <label for="name">
+                  <i class="fa fa-user"></i> Full Name *
+                </label>
+                <input type="text" id="name" name="name" placeholder="John Smith" required />
+              </div>
+              <div class="form-group">
+                <label for="email">
+                  <i class="fa fa-envelope"></i> Email *
+                </label>
+                <input type="email" id="email" name="email" placeholder="john@email.com" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">
+                  <i class="fa fa-phone"></i> Phone *
+                </label>
+                <input type="tel" id="phone" name="phone" placeholder="+44 7700 000000" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="vehicle-type">
+                <i class="fa fa-car"></i> Vehicle Preference
+              </label>
+              <select id="vehicle-type" name="vehicle-type">
+                <option value="">Any available vehicle</option>
+                <option value="executive-sedan">Executive Sedan (Mercedes E-Class)</option>
+                <option value="luxury-sedan">Luxury Sedan (Mercedes S-Class)</option>
+                <option value="suv">Luxury SUV (Mercedes V-Class)</option>
+                <option value="van">Business Van (7 seats)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="notes">
+                <i class="fa fa-comment"></i> Special Requests
+              </label>
+              <textarea id="notes" name="notes" placeholder="Flight number, child seat, meet & greet, luggage details..." rows="2"></textarea>
+            </div>
+
+            <div class="form-bottom">
+              <label class="checkbox-label">
+                <input type="checkbox" name="gdpr" required />
+                <span>I agree to the <a href="#">Privacy Policy</a> and Terms of Service *</span>
+              </label>
+              <button type="submit" class="btn btn-gold btn-large btn-full">
+                <i class="fa fa-paper-plane"></i>
+                Request Booking & Get Quote
+              </button>
+            </div>
+
+            <div class="form-note">
+              <i class="fa fa-lock"></i> Secure booking · No payment required now · Confirmation within 15 minutes
+            </div>
+          </form>
+
+          <!-- Tab: Hourly -->
+          <form class="booking-form tab-content" id="tab-hourly" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="h-location">
+                  <i class="fa fa-location-dot"></i> Pickup Location *
+                </label>
+                <input type="text" id="h-location" name="h-location" placeholder="Starting location..." required />
+              </div>
+              <div class="form-group">
+                <label for="h-hours">
+                  <i class="fa fa-hourglass"></i> Hours Needed *
+                </label>
+                <select id="h-hours" name="h-hours" required>
+                  <option value="">Select hours...</option>
+                  <option value="2">2 Hours</option>
+                  <option value="3">3 Hours</option>
+                  <option value="4">4 Hours</option>
+                  <option value="6">6 Hours</option>
+                  <option value="8">8 Hours (Full Day)</option>
+                  <option value="10+">10+ Hours</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row form-row-3">
+              <div class="form-group">
+                <label for="h-date"><i class="fa fa-calendar"></i> Date *</label>
+                <input type="date" id="h-date" name="h-date" required />
+              </div>
+              <div class="form-group">
+                <label for="h-time"><i class="fa fa-clock"></i> Start Time *</label>
+                <input type="time" id="h-time" name="h-time" required />
+              </div>
+              <div class="form-group">
+                <label for="h-pax"><i class="fa fa-users"></i> Passengers *</label>
+                <select id="h-pax" name="h-pax" required>
+                  <option value="">Select...</option>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5+">5+</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row form-row-3">
+              <div class="form-group">
+                <label for="h-name"><i class="fa fa-user"></i> Name *</label>
+                <input type="text" id="h-name" name="h-name" placeholder="Full Name" required />
+              </div>
+              <div class="form-group">
+                <label for="h-email"><i class="fa fa-envelope"></i> Email *</label>
+                <input type="email" id="h-email" name="h-email" placeholder="Email" required />
+              </div>
+              <div class="form-group">
+                <label for="h-phone"><i class="fa fa-phone"></i> Phone *</label>
+                <input type="tel" id="h-phone" name="h-phone" placeholder="Phone" required />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-gold btn-large btn-full">
+              <i class="fa fa-paper-plane"></i> Request Hourly Booking
+            </button>
+            <div class="form-note">
+              <i class="fa fa-lock"></i> No payment required · Reply within 15 minutes
+            </div>
+          </form>
+
+          <!-- Tab: Quote -->
+          <form class="booking-form tab-content" id="tab-quote" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="q-name"><i class="fa fa-user"></i> Full Name *</label>
+                <input type="text" id="q-name" name="q-name" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <label for="q-company"><i class="fa fa-building"></i> Company (optional)</label>
+                <input type="text" id="q-company" name="q-company" placeholder="Company Name" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="q-email"><i class="fa fa-envelope"></i> Email *</label>
+                <input type="email" id="q-email" name="q-email" placeholder="Email" required />
+              </div>
+              <div class="form-group">
+                <label for="q-phone"><i class="fa fa-phone"></i> Phone *</label>
+                <input type="tel" id="q-phone" name="q-phone" placeholder="Phone" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="q-details"><i class="fa fa-comment"></i> Tell us about your requirements *</label>
+              <textarea id="q-details" name="q-details" placeholder="Describe your journey, dates, number of passengers, vehicle preference, any special requirements..." rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-large btn-full">
+              <i class="fa fa-paper-plane"></i> Request a Custom Quote
+            </button>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES SECTION ========== -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">What We Offer</span>
+          <h2 class="section-title">World-Class Chauffeur Services</h2>
+          <p class="section-subtitle">
+            From airport pickups to corporate accounts — every journey delivered with precision, discretion and style.
+          </p>
+        </div>
+
+        <div class="services-grid">
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa fa-plane-arrival"></i>
+            </div>
+            <h3>Airport Transfers</h3>
+            <p>Meet & greet service, flight tracking, waiting time included. All major airports covered.</p>
+            <ul class="service-features">
+              <li><i class="fa fa-check"></i> Flight monitoring</li>
+              <li><i class="fa fa-check"></i> Meet & greet in arrivals</li>
+              <li><i class="fa fa-check"></i> 60 min free waiting</li>
+            </ul>
+            <a href="#booking" class="service-link">Book Transfer <i class="fa fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service-card service-card--featured">
+            <div class="service-badge">Most Popular</div>
+            <div class="service-icon">
+              <i class="fa fa-briefcase"></i>
+            </div>
+            <h3>Corporate Travel</h3>
+            <p>Dedicated corporate accounts with monthly invoicing. Perfect for executives and business teams.</p>
+            <ul class="service-features">
+              <li><i class="fa fa-check"></i> Corporate account available</li>
+              <li><i class="fa fa-check"></i> Monthly invoicing</li>
+              <li><i class="fa fa-check"></i> Priority booking</li>
+            </ul>
+            <a href="#booking" class="service-link">Corporate Enquiry <i class="fa fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa fa-rings-wedding"></i>
+            </div>
+            <h3>Weddings & Events</h3>
+            <p>Make your special day unforgettable with our impeccably presented wedding chauffeur service.</p>
+            <ul class="service-features">
+              <li><i class="fa fa-check"></i> Decorated vehicles</li>
+              <li><i class="fa fa-check"></i> Red carpet service</li>
+              <li><i class="fa fa-check"></i> Champagne on request</li>
+            </ul>
+            <a href="#booking" class="service-link">Plan Your Day <i class="fa fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa fa-clock"></i>
+            </div>
+            <h3>Hourly Chauffeur</h3>
+            <p>Flexible hourly hire for shopping, city tours, meetings or any occasion requiring a private driver.</p>
+            <ul class="service-features">
+              <li><i class="fa fa-check"></i> From 2 hours minimum</li>
+              <li><i class="fa fa-check"></i> Multiple stops</li>
+              <li><i class="fa fa-check"></i> Full day available</li>
+            </ul>
+            <a href="#booking" class="service-link">Book Hourly <i class="fa fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa fa-road"></i>
+            </div>
+            <h3>Long Distance</h3>
+            <p>Comfortable long-distance journeys across the country. Fixed prices, no surprises.</p>
+            <ul class="service-features">
+              <li><i class="fa fa-check"></i> Fixed-price guarantee</li>
+              <li><i class="fa fa-check"></i> Comfort stops included</li>
+              <li><i class="fa fa-check"></i> Wi-Fi available</li>
+            </ul>
+            <a href="#booking" class="service-link">Plan Journey <i class="fa fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa fa-crown"></i>
+            </div>
+            <h3>VIP & Concierge</h3>
+            <p>Complete VIP experience with personal concierge, security drivers and ultra-luxury vehicles.</p>
+            <ul class="service-features">
+              <li><i class="fa fa-check"></i> Personal concierge</li>
+              <li><i class="fa fa-check"></i> Security drivers</li>
+              <li><i class="fa fa-check"></i> Ultra-luxury fleet</li>
+            </ul>
+            <a href="#booking" class="service-link">VIP Enquiry <i class="fa fa-arrow-right"></i></a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WHY CHOOSE US ========== -->
+    <section class="why-section">
+      <div class="container">
+        <div class="why-grid">
+          <div class="why-content">
+            <span class="section-tag">Why EliteDrive</span>
+            <h2>The Standard Others<br /><span class="gold">Aspire To</span></h2>
+            <p>
+              With over 10 years of service and 2,400+ satisfied clients, we've built our reputation on one simple principle: your comfort and punctuality are never compromised.
+            </p>
+            <div class="why-stats">
+              <div class="stat">
+                <span class="stat-number">2,400+</span>
+                <span class="stat-label">Happy Clients</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">10+</span>
+                <span class="stat-label">Years Experience</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">98%</span>
+                <span class="stat-label">On-Time Rate</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">24/7</span>
+                <span class="stat-label">Available</span>
+              </div>
+            </div>
+            <a href="#booking" class="btn btn-gold">Book Your Ride</a>
+          </div>
+
+          <div class="why-features">
+            <div class="why-item">
+              <div class="why-icon"><i class="fa fa-shield-halved"></i></div>
+              <div>
+                <h4>Fully Licensed & Insured</h4>
+                <p>All vehicles are fully licensed, regularly inspected and covered by comprehensive insurance.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-icon"><i class="fa fa-user-tie"></i></div>
+              <div>
+                <h4>Professional Chauffeurs</h4>
+                <p>Vetted, trained and suited chauffeurs with extensive local knowledge and impeccable discretion.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-icon"><i class="fa fa-satellite-dish"></i></div>
+              <div>
+                <h4>Real-Time Flight Tracking</h4>
+                <p>We monitor your flight so you're never waiting — we adjust pickup times automatically.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-icon"><i class="fa fa-credit-card"></i></div>
+              <div>
+                <h4>Fixed-Price Guarantee</h4>
+                <p>No surge pricing, no hidden fees. The price you're quoted is the price you pay.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-icon"><i class="fa fa-leaf"></i></div>
+              <div>
+                <h4>Eco-Friendly Options</h4>
+                <p>Hybrid and electric vehicles available for environmentally conscious clients.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-icon"><i class="fa fa-mobile-screen"></i></div>
+              <div>
+                <h4>Easy Digital Booking</h4>
+                <p>Book online, by phone or WhatsApp. Instant confirmation and reminders sent automatically.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FLEET SECTION ========== -->
+    <section class="fleet-section" id="fleet">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Fleet</span>
+          <h2 class="section-title">Immaculate Vehicles,<br /><span class="gold">Exceptional Comfort</span></h2>
+          <p class="section-subtitle">Every vehicle in our fleet is less than 3 years old, meticulously maintained and prepared before each journey.</p>
+        </div>
+
+        <!-- Fleet Filter -->
+        <div class="fleet-filters">
+          <button class="filter-btn active" data-filter="all">All Vehicles</button>
+          <button class="filter-btn" data-filter="sedan">Sedans</button>
+          <button class="filter-btn" data-filter="suv">SUVs</button>
+          <button class="filter-btn" data-filter="van">Vans</button>
+        </div>
+
+        <div class="fleet-grid" id="fleetGrid">
+
+          <div class="fleet-card" data-category="sedan">
+            <div class="fleet-img-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600&q=75" 
+                alt="Mercedes E-Class executive sedan - chauffeur service"
+                loading="lazy"
+                width="600" height="400"
+              />
+              <span class="fleet-badge">Executive</span>
+            </div>
+            <div class="fleet-info">
+              <h3>Mercedes E-Class</h3>
+              <div class="fleet-specs">
+                <span><i class="fa fa-users"></i> Up to 3 pax</span>
+                <span><i class="fa fa-suitcase"></i> 3 bags</span>
+                <span><i class="fa fa-wifi"></i> Wi-Fi</span>
+              </div>
+              <p class="fleet-desc">Ideal for solo executives and small groups. Leather interior, climate control, premium sound system.</p>
+              <div class="fleet-amenities">
+                <span>Water provided</span>
+                <span>Phone charger</span>
+                <span>Newspapers</span>
+              </div>
+              <div class="fleet-action">
+                <span class="fleet-price">From £65</span>
+                <a href="#booking" class="btn btn-gold btn-sm">Book This Car</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="fleet-card" data-category="sedan">
+            <div class="fleet-img-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=600&q=75" 
+                alt="Mercedes S-Class luxury sedan chauffeur"
+                loading="lazy"
+                width="600" height="400"
+              />
+              <span class="fleet-badge fleet-badge--gold">Luxury</span>
+            </div>
+            <div class="fleet-info">
+              <h3>Mercedes S-Class</h3>
+              <div class="fleet-specs">
+                <span><i class="fa fa-users"></i> Up to 3 pax</span>
+                <span><i class="fa fa-suitcase"></i> 3 bags</span>
+                <span><i class="fa fa-star"></i> Premium</span>
+              </div>
+              <p class="fleet-desc">Our flagship luxury sedan. Massaging seats, ambient lighting, panoramic roof and top-tier audio.</p>
+              <div class="fleet-amenities">
+                <span>Champagne</span>
+                <span>Tablet</span>
+                <span>Blinds</span>
+              </div>
+              <div class="fleet-action">
+                <span class="fleet-price">From £95</span>
+                <a href="#booking" class="btn btn-gold btn-sm">Book This Car</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="fleet-card" data-category="suv">
+            <div class="fleet-img-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=600&q=75" 
+                alt="BMW 7 Series luxury chauffeur car"
+                loading="lazy"
+                width="600" height="400"
+              />
+              <span class="fleet-badge">Business</span>
+            </div>
+            <div class="fleet-info">
+              <h3>BMW 7 Series</h3>
+              <div class="fleet-specs">
+                <span><i class="fa fa-users"></i> Up to 3 pax</span>
+                <span><i class="fa fa-suitcase"></i> 3 bags</span>
+                <span><i class="fa fa-wifi"></i> Wi-Fi</span>
+              </div>
+              <p class="fleet-desc">The ultimate driving machine for those who demand performance and luxury in equal measure.</p>
+              <div class="fleet-amenities">
+                <span>Water provided</span>
+                <span>Tablet stand</span>
+                <span>Heated seats</span>
+              </div>
+              <div class="fleet-action">
+                <span class="fleet-price">From £85</span>
+                <a href="#booking" class="btn btn-gold btn-sm">Book This Car</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="fleet-card" data-category="van">
+            <div class="fleet-img-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=75" 
+                alt="Mercedes V-Class luxury van - group transfers"
+                loading="lazy"
+                width="600" height="400"
+              />
+              <span class="fleet-badge fleet-badge--silver">Group</span>
+            </div>
+            <div class="fleet-info">
+              <h3>Mercedes V-Class</h3>
+              <div class="fleet-specs">
+                <span><i class="fa fa-users"></i> Up to 7 pax</span>
+                <span><i class="fa fa-suitcase"></i> 7 bags</span>
+                <span><i class="fa fa-wifi"></i> Wi-Fi</span>
+              </div>
+              <p class="fleet-desc">Perfect for families, groups and corporate teams. Spacious, comfortable and elegantly appointed.</p>
+              <div class="fleet-amenities">
+                <span>Large boot</span>
+                <span>Privacy glass</span>
+                <span>USB ports</span>
+              </div>
+              <div class="fleet-action">
+                <span class="fleet-price">From £120</span>
+                <a href="#booking" class="btn btn-gold btn-sm">Book This Car</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== OFFERS SECTION ========== -->
+    <section class="offers-section" id="offers">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Special Offers</span>
+          <h2 class="section-title">Exclusive Packages & <span class="gold">Deals</span></h2>
+        </div>
+
+        <div class="offers-grid">
+          <div class="offer-card offer-card--primary">
+            <div class="offer-tag">Limited Time</div>
+            <div class="offer-icon"><i class="fa fa-plane"></i></div>
+            <h3>Airport Express</h3>
+            <div class="offer-price">
+              <span class="old-price">£85</span>
+              <span class="new-price">£65</span>
+            </div>
+            <p>Heathrow or Gatwick to Central London. Fixed price, meet & greet, flight tracking included.</p>
+            <ul>
+              <li><i class="fa fa-check"></i> All terminals</li>
+              <li><i class="fa fa-check"></i> 60 min free wait</li>
+              <li><i class="fa fa-check"></i> Name board included</li>
+            </ul>
+            <a href="#booking" class="btn btn-gold">Book Now — Save £20</a>
+          </div>
+
+          <div class="offer-card">
+            <div class="offer-tag offer-tag--silver">Corporate</div>
+            <div class="offer-icon"><i class="fa fa-briefcase"></i></div>
+            <h3>Business Package</h3>
+            <div class="offer-price">
+              <span class="new-price">20% OFF</span>
+            </div>
+            <p>Monthly corporate accounts with priority booking, dedicated account manager and consolidated invoicing.</p>
+            <ul>
+              <li><i class="fa fa-check"></i> Monthly invoice</li>
+              <li><i class="fa fa-check"></i> Priority booking</li>
+              <li><i class="fa fa-check"></i> Account manager</li>
+            </ul>
+            <a href="#booking" class="btn btn-outline-gold">Enquire Now</a>
+          </div>
+
+          <div class="offer-card">
+            <div class="offer-tag offer-tag--rose">Wedding</div>
+            <div class="offer-icon"><i class="fa fa-heart"></i></div>
+            <h3>Wedding Special</h3>
+            <div class="offer-price">
+              <span class="new-price">From £250</span>
+            </div>
+            <p>Complete wedding day package including decorated S-Class, champagne, ribbons and full day coverage.</p>
+            <ul>
+              <li><i class="fa fa-check"></i> Decorated S-Class</li>
+              <li><i class="fa fa-check"></i> Champagne included</li>
+              <li><i class="fa fa-check"></i> Full day hire</li>
+            </ul>
+            <a href="#booking" class="btn btn-outline-gold">Plan Your Day</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HOW IT WORKS ========== -->
+    <section class="how-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Simple Process</span>
+          <h2 class="section-title">How It Works</h2>
+          <p class="section-subtitle">Booking your chauffeur takes less than 2 minutes.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step">
+            <div class="step-number">01</div>
+            <div class="step-icon"><i class="fa fa-keyboard"></i></div>
+            <h3>Fill the Form</h3>
+            <p>Enter your pickup, destination, date and contact details in our quick booking form above.</p>
+          </div>
+          <div class="step-arrow"><i class="fa fa-arrow-right"></i></div>
+          <div class="step">
+            <div class="step-number">02</div>
+            <div class="step-icon"><i class="fa fa-check-circle"></i></div>
+            <h3>Get Confirmation</h3>
+            <p>We confirm your booking within 15 minutes via email and SMS with full journey details.</p>
+          </div>
+          <div class="step-arrow"><i class="fa fa-arrow-right"></i></div>
+          <div class="step">
+            <div class="step-number">03</div>
+            <div class="step-icon"><i class="fa fa-car"></i></div>
+            <h3>Meet Your Chauffeur</h3>
+            <p>Your professional chauffeur arrives on time, immaculate and ready to deliver an exceptional journey.</p>
+          </div>
+          <div class="step-arrow"><i class="fa fa-arrow-right"></i></div>
+          <div class="step">
+            <div class="step-number">04</div>
+            <div class="step-icon"><i class="fa fa-star"></i></div>
+            <h3>Arrive in Style</h3>
+            <p>Relax, enjoy the ride and arrive at your destination refreshed and on time — every single time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== REVIEWS SECTION ========== -->
+    <section class="reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Client Reviews</span>
+          <h2 class="section-title">What Our Clients Say</h2>
+          <div class="reviews-aggregate">
+            <div class="stars-large">
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+            </div>
+            <div>
+              <strong>4.9 out of 5</strong>
+              <span>Based on 247 Google Reviews</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid">
+
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-avatar">JM</div>
+              <div class="reviewer-info">
+                <strong>James Mitchell</strong>
+                <span>Business Executive</span>
+              </div>
+              <div class="review-source">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/272px-Google_2015_logo.svg.png" alt="Google" width="50" loading="lazy" />
+              </div>
+            </div>
+            <div class="stars">★★★★★</div>
+            <p>"Absolutely outstanding service. The driver was waiting at arrivals with a name board, car was immaculate. Used EliteDrive 12 times now and never once been disappointed. My go-to for all business travel."</p>
+            <span class="review-date">2 weeks ago</span>
+          </div>
+
+          <div class="review-card review-card--featured">
+            <div class="review-header">
+              <div class="reviewer-avatar">SK</div>
+              <div class="reviewer-info">
+                <strong>Sarah Kingsley</strong>
+                <span>Bride</span>
+              </div>
+              <div class="review-source">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/272px-Google_2015_logo.svg.png" alt="Google" width="50" loading="lazy" />
+              </div>
+            </div>
+            <div class="stars">★★★★★</div>
+            <p>"They made our wedding day perfect. The car was beautifully decorated, champagne was ready, and our chauffeur was absolutely charming. Every single detail was taken care of without us having to ask. HIGHLY recommend."</p>
+            <span class="review-date">1 month ago</span>
+          </div>
+
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-avatar">RP</div>
+              <div class="reviewer-info">
+                <strong>Robert Pearson</strong>
+                <span>Frequent Traveller</span>
+              </div>
+              <div class="review-source">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/272px-Google_2015_logo.svg.png" alt="Google" width="50" loading="lazy" />
+              </div>
+            </div>
+            <div class="stars">★★★★★</div>
+            <p>"After trying several chauffeur services, EliteDrive is by far the best in London. Punctual, professional, clean vehicles. The driver even tracked my delayed flight and adjusted pickup time without me having to call. Brilliant."</p>
+            <span class="review-date">3 weeks ago</span>
+          </div>
+
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-avatar">AL</div>
+              <div class="reviewer-info">
+                <strong>Amanda Liu</strong>
+                <span>Corporate Client</span>
+              </div>
+              <div class="review-source">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/272px-Google_2015_logo.svg.png" alt="Google" width="50" loading="lazy" />
+              </div>
+            </div>
+            <div class="stars">★★★★★</div>
+            <p>"We set up a corporate account for our entire team. The management is seamless, invoicing is clear, and the quality is consistently excellent. All our international clients now use EliteDrive when visiting."</p>
+            <span class="review-date">1 month ago</span>
+          </div>
+
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-avatar">DH</div>
+              <div class="reviewer-info">
+                <strong>David Harrison</strong>
+                <span>Regular Client</span>
+              </div>
+              <div class="review-source">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/272px-Google_2015_logo.svg.png" alt="Google" width="50" loading="lazy" />
+              </div>
+            </div>
+            <div class="stars">★★★★★</div>
+            <p>"What separates EliteDrive is the attention to detail. Cold water in the car, newspapers available, phone charger ready — all without asking. It's the little things that matter and they get everything right."</p>
+            <span class="review-date">2 months ago</span>
+          </div>
+
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-avatar">CF</div>
+              <div class="reviewer-info">
+                <strong>Charlotte Ford</strong>
+                <span>Event Organiser</span>
+              </div>
+              <div class="review-source">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/272px-Google_2015_logo.svg.png" alt="Google" width="50" loading="lazy" />
+              </div>
+            </div>
+            <div class="stars">★★★★★</div>
+            <p>"Coordinated 8 vehicles for a large corporate event. Everything ran like clockwork. Communication was excellent throughout, all drivers arrived early, and the clients were incredibly impressed. Will definitely use again."</p>
+            <span class="review-date">3 months ago</span>
+          </div>
+
+        </div>
+
+        <div class="reviews-cta">
+          <a href="https://google.com" target="_blank" rel="noopener" class="btn btn-outline-gold">
+            <i class="fa-brands fa-google"></i> Read All 247 Reviews on Google
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LOCATIONS SECTION ========== -->
+    <section class="locations-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Coverage</span>
+          <h2 class="section-title">Areas We Serve</h2>
+          <p class="section-subtitle">Comprehensive coverage across London and major UK destinations.</p>
+        </div>
+        <div class="locations-grid">
+          <a href="#" class="location-card">
+            <i class="fa fa-plane"></i>
+            <span>Heathrow Airport</span>
+          </a>
+          <a href="#" class="location-card">
+            <i class="fa fa-plane"></i>
+            <span>Gatwick Airport</span>
+          </a>
+          <a href="#" class="location-card">
+            <i class="fa fa-plane"></i>
+            <span>Stansted Airport</span>
+          </a>
+          <a href="#" class="location-card">
+            <i class="fa fa-plane"></i>
+            <span>Luton Airport</span>
+          </a>
+          <a href="#" class="location-card">
+            <i class="fa fa-city"></i>
+            <span>Central London</span>
+          </a>
+          <a href="#" class="location-card">
+            <i class="fa fa-building"></i>
+            <span>Canary Wharf</span>
+          </a>
+          <a href="#" class="location-card">
+            <i class="fa fa-landmark"></i>
+            <span>West End</span>
+          </a>
+          <a href="#" class="location-card">
+            <i class="fa fa-map-pin"></i>
+            <span>Surrey & Kent</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FINAL CTA BANNER ========== -->
+    <section class="cta-banner">
+      <div class="cta-banner-bg">
+        <div class="cta-overlay"></div>
+        <img 
+          src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1600&q=75" 
+          alt="Luxury chauffeur service background"
+          loading="lazy"
+        />
+      </div>
+      <div class="cta-content container">
+        <h2>Ready to Travel in Style?</h2>
+        <p>Join 2,400+ clients who trust EliteDrive for every journey.</p>
+        <div class="cta-buttons">
+          <a href="#booking" class="btn btn-gold btn-large">
+            <i class="fa fa-calendar-check"></i> Book Your Ride
+          </a>
+          <a href="tel:+442012345678" class="btn btn-outline-white btn-large">
+            <i class="fa fa-phone"></i> Call Now
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="contact">
+    <div class="footer-top container">
+
+      <div class="footer-col footer-brand">
+        <a href="/" class="logo">
+          <span class="logo-icon">◆</span>
+          <span class="logo-text">Elite<span class="gold">Drive</span></span>
+        </a>
+        <p>London's premier luxury chauffeur service. Professional, punctual and perfectly presented — every journey, every time.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Airport Transfers</a></li>
+          <li><a href="#">Corporate Travel</a></li>
+          <li><a href="#">Wedding Cars</a></li>
+          <li><a href="#">Hourly Hire</a></li>
+          <li><a href="#">Long Distance</a></li>
+          <li><a href="#">VIP & Concierge</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Our Fleet</h4>
+        <ul>
+          <li><a href="#">Mercedes E-Class</a></li>
+          <li><a href="#">Mercedes S-Class</a></li>
+          <li><a href="#">BMW 7 Series</a></li>
+          <li><a href="#">Mercedes V-Class</a></li>
+          <li><a href="#">Range Rover</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li>
+            <i class="fa fa-phone"></i>
+            <a href="tel:+442012345678">+44 20 1234 5678</a>
+          </li>
+          <li>
+            <i class="fa-brands fa-whatsapp"></i>
+            <a href="https://wa.me/442012345678">WhatsApp Us</a>
+          </li>
+          <li>
+            <i class="fa fa-envelope"></i>
+            <a href="mailto:info@elitedrive.co.uk">info@elitedrive.co.uk</a>
+          </li>
+          <li>
+            <i class="fa fa-location-dot"></i>
+            <span>123 Luxury Lane, London SW1A 1AA</span>
+          </li>
+        </ul>
+        <div class="footer-hours">
+          <h5><i class="fa fa-clock"></i> Opening Hours</h5>
+          <p>24 hours / 7 days a week</p>
+          <p>Booking office: Mon–Fri 8AM–8PM</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-map">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.7!2d-0.1276!3d51.5074!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTHCsDMwJzI2LjYiTiAwwrAwNyc0MC4yIlc!5e0!3m2!1sen!2suk!4v1234567890" 
+        width="100%" 
+        height="200" 
+        style="border:0;display:block;" 
+        allowfullscreen="" 
+        loading="lazy"
+        title="EliteDrive office location map"
+      ></iframe>
+    </div>
+
+    <div class="footer-bottom container">
+      <p>© 2025 EliteDrive Chauffeur Services Ltd. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== STICKY MOBILE BAR ========== -->
+  <div class="sticky-mobile-bar">
+    <a href="tel:+442012345678" class="sticky-call">
+      <i class="fa fa-phone"></i> Call
+    </a>
+    <a href="https://wa.me/442012345678" class="sticky-whatsapp">
+      <i class="fa-brands fa-whatsapp"></i> WhatsApp
+    </a>
+    <a href="#booking" class="sticky-book">
+      <i class="fa fa-calendar-check"></i> Book Now
+    </a>
+  </div>
+
+  <!-- ========== COOKIE BANNER ========== -->
+  <div class="cookie-banner" id="cookieBanner">
+    <div class="cookie-content">
+      <p>
+        <i class="fa fa-cookie-bite"></i>
+        We use cookies to improve your experience and for analytics. 
+        <a href="#">Privacy Policy</a>
+      </p>
+      <div class="cookie-buttons">
+        <button class="btn btn-outline-gold btn-sm" id="cookieDecline">Decline</button>
+        <button class="btn btn-gold btn-sm" id="cookieAccept">Accept All</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== BOOKING SUCCESS MODAL ========== -->
+  <div class="modal-overlay" id="successModal">
+    <div class="modal">
+      <div class="modal-icon">✓</div>
+      <h3>Booking Request Received!</h3>
+      <p>Thank you! We'll confirm your booking within <strong>15 minutes</strong> via email and SMS.</p>
+      <p class="modal-ref">Reference: <strong id="bookingRef">ELD-2025-0001</strong></p>
+      <div class="modal-buttons">
+        <a href="tel:+442012345678" class="btn btn-outline-gold">
+          <i class="fa fa-phone"></i> Call Us
+        </a>
+        <button class="btn btn-gold" id="closeModal">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa fa-arrow-up"></i>
+  </button>
+
+  <!-- Main JS -->
+  <script src="js/test.js"></script>
+
+</body>
+</html>
